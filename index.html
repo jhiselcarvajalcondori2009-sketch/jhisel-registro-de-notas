@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistema Escolar</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <h1>🏫 Sistema Escolar</h1>
+  <h3>Unidad Educativa Mallco Rancho</h3>
+
+  <div class="form">
+
+    <input id="nombre" placeholder="Nombre">
+    <input id="apellido" placeholder="Apellido">
+
+    <input type="number" id="n1" placeholder="Nota 1er Trimestre">
+    <input type="number" id="n2" placeholder="Nota 2do Trimestre">
+    <input type="number" id="n3" placeholder="Nota 3er Trimestre">
+
+    <input type="number" id="asis" placeholder="Asistencia %">
+
+    <button onclick="guardar()">📌 Guardar y Registrar</button>
+
+  </div>
+
+  <h2>📋 Estudiantes registrados</h2>
+  <div id="lista"></div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
